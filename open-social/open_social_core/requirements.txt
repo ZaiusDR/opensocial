@@ -1,4 +1,4 @@
-boto3==1.44.1
+boto3==1.44.12
 gql[requests]==4.4.0
-pymongo[aws]==4.19.0
+pymongo[aws]==4.20.2
 requests==2.34.2
